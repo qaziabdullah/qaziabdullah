@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 300" width="1280" height="300" role="img" aria-label="Qazi Abdullah, founder of RyteByte">
+<defs><radialGradient id="g" cx="82%" cy="35%" r="60%"><stop offset="0" stop-color="#262623"/><stop offset="1" stop-color="#141513" stop-opacity="0"/></radialGradient></defs>
+<rect width="1280" height="300" rx="24" fill="#141513"/><rect width="1280" height="300" rx="24" fill="url(#g)"/>
+<text x="72" y="98" font-family="'DM Mono','SFMono-Regular',Consolas,monospace" font-size="16" letter-spacing="2" fill="#ff6a2b">HELLO, I AM</text>
+<text x="68" y="178" font-family="'Space Grotesk','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="88" font-weight="700" letter-spacing="-4" fill="#eeede8">Qazi Abdullah</text>
+<text x="72" y="226" font-family="'Space Grotesk','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="28" fill="#b3b3ac">Founder of RyteByte · software, ads, design, crypto</text>
+<text x="72" y="266" font-family="'DM Mono','SFMono-Regular',Consolas,monospace" font-size="16" letter-spacing="1" fill="#b3b3ac">"If it works, I didn't make it."</text>
+<rect x="1010" y="51.0" width="92" height="92" rx="18" fill="#ff6a2b" stroke="#ff6a2b" stroke-width="1.5"/>
+<text x="1056.0" y="110.0" text-anchor="middle" font-family="'DM Mono','SFMono-Regular',Consolas,monospace" font-size="38" font-weight="500" fill="#141411">R</text>
+<rect x="1116" y="51.0" width="92" height="92" rx="18" fill="#2b2c28" stroke="#3a3b36" stroke-width="1.5"/>
+<text x="1162.0" y="110.0" text-anchor="middle" font-family="'DM Mono','SFMono-Regular',Consolas,monospace" font-size="38" font-weight="500" fill="#eeede8">B</text>
+<rect x="1010" y="157.0" width="92" height="92" rx="18" fill="#2b2c28" stroke="#3a3b36" stroke-width="1.5"/>
+<text x="1056.0" y="216.0" text-anchor="middle" font-family="'DM Mono','SFMono-Regular',Consolas,monospace" font-size="38" font-weight="500" fill="#eeede8">M</text>
+<rect x="1116" y="157.0" width="92" height="92" rx="18" fill="#2b2c28" stroke="#3a3b36" stroke-width="1.5"/>
+<text x="1162.0" y="216.0" text-anchor="middle" font-family="'DM Mono','SFMono-Regular',Consolas,monospace" font-size="38" font-weight="500" fill="#eeede8">G</text>
+</svg>
